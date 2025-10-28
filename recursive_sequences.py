@@ -10,7 +10,7 @@ def evaluate_range(sequence: float, n: int, r: int):
     for i in range(n, n + r): 
         evaluate(sequence, n=i)
 
-def redef_sequence() -> float:
+def redef_sequence():
     print("create a recursive sequence of the form\na(n) = m(a(n - 1)) + b.\n")
     i = input("initial, a(1): ")
     c = input("linear coefficient, m: ")
